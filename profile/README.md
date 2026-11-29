@@ -4,6 +4,7 @@
 
 **Industrial Intelligence & Autonomous Systems**
 
+![RMAA Holdings Views](https://komarev.com/ghpvc/?username=RMAAPK&color=red&style=flat-square&label=ORG+VIEWS)
 [![Ecosystem](https://img.shields.io/badge/Status-Active%20Operations-0984e3?style=flat-square)](https://rmaa.pk)
 [![Security](https://img.shields.io/badge/Security-Air--Gapped%20%7C%20Zero--Trust-2ed573?style=flat-square)](https://rmaa.pk)
 [![Infrastructure](https://img.shields.io/badge/Infrastructure-Edge%20%26%20Industrial-2f3542?style=flat-square)](https://rmaa.pk)
