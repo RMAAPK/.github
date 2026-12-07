@@ -20,7 +20,7 @@
 ### Core Engineering Focus
 
 #### 🏭 Industrial Edge & Advanced Telemetry
-* **ForgeAI** — Real-time acoustic telemetry, vibrational monitoring, and predictive spindle protection for industrial CNC machining centers.
+* **AcousticsAI** — Real-time acoustic telemetry, vibrational monitoring, and predictive spindle protection for industrial CNC machining centers.
 * **TrackOn** — Resilient peer-to-peer telemetry and mesh protocol architecture designed for robust asset tracking in low-connectivity environments.
 
 #### 🏛️ Agent Protocol & Financial Infrastructure
